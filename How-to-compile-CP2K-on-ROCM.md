@@ -1,0 +1,1 @@
+How to compile CP2k on ROCM
